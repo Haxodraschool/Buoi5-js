@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buổi 5</title>
+  </head>
+  <body>
+    <script>
+      let sotienvay;
+      let laisuat = 0.05;
+      do {
+        sotienvay = prompt("nhập số tiền bạn cần vay (tối đa 1000 USD)");
+      } while (isNaN(sotienvay) || sotienvay <= 100 || sotienvay >= 1000);
+      let sodu = sotienvay;
+      let nam = 1;
+      while (nam <= 10) {
+        sodu = sodu * (1 + laisuat);
+        alert("Năm " + nam + ": " + sodu + " USD");
+        nam++;
+        if (sodu >= sotienvay * 2) {
+          alert("Số dư đã gấp đôi số tiền vay ");
+          break;
+        }
+      }
+    </script>
+  </body>
+</html>

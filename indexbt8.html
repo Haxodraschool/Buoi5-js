@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>buổi 5</title>
+  </head>
+  <body>
+    <script>
+      let baucu = [
+        { ungcuvien: "A", sophieu: 50 },
+        { ungcuvien: "B", sophieu: 30 },
+        { ungcuvien: "C", sophieu: 20 },
+      ];
+
+      let tongphieu = 0;
+      for (let item of baucu) {
+        tongphieu += item.sophieu;
+      }
+      alert("Tổng số phiếu: " + tongphieu);
+
+      for (let ungvien of baucu) {
+        for (let key in ungvien) {
+          alert(key + ": " + ungvien[key]);
+        }
+      }
+    </script>
+  </body>
+</html>
